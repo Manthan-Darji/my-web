@@ -48,7 +48,9 @@ export function HeroSection({
               <button type="button" onClick={onContact} className="btn-brutal">
                 Contact Me
               </button>
-              
+              <a href="https://manthan-darji.github.io/" target="_blank" rel="noopener noreferrer" className="btn-brutal">
+                My Permanent Home ↗
+              </a>
             </motion.div>
 
             <motion.blockquote initial={{
