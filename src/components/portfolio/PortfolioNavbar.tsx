@@ -59,6 +59,9 @@ export function PortfolioNavbar() {
             {links.map(l => <button key={l.id} type="button" onClick={() => scrollToId(l.id)} className={cn("rounded-md px-3 py-1.5 text-sm text-muted-foreground transition", "hover:text-foreground hover:neon-ring")}>
               {l.label}
             </button>)}
+            <a href="https://manthan-darji.github.io/" target="_blank" rel="noopener noreferrer" className={cn("rounded-md px-3 py-1.5 text-sm text-muted-foreground transition", "hover:text-foreground hover:neon-ring")}>
+              Permanent Home ↗
+            </a>
           </nav>
 
           <button type="button" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-label="Toggle menu" className="md:hidden rounded-md px-2 py-1 text-xs text-muted-foreground transition hover:text-foreground">
@@ -73,6 +76,9 @@ export function PortfolioNavbar() {
         }} className="block w-full rounded-md px-3 py-2.5 text-left text-sm text-muted-foreground transition hover:text-foreground hover:neon-ring">
               {l.label}
             </button>)}
+          <a href="https://manthan-darji.github.io/" target="_blank" rel="noopener noreferrer" className="block w-full rounded-md px-3 py-2.5 text-left text-sm text-muted-foreground transition hover:text-foreground hover:neon-ring">
+            Permanent Home ↗
+          </a>
         </div> : null}
     </div>
   </div>;
