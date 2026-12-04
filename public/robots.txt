@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.manthan.me/sitemap.xml
+Sitemap: https://manthanlabs.cv/sitemap.xml
