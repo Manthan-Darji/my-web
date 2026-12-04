@@ -15,6 +15,14 @@ export function PortfolioFooter() {
           <p className="text-sm text-muted-foreground">
             © 2026. Made by <span className="text-foreground">Manthan Darji</span>.
           </p>
+          <div className="flex items-center gap-4 text-sm">
+            <a href="#about" className="text-muted-foreground transition hover:text-foreground">
+              About
+            </a>
+            <a href="#contacts" className="text-muted-foreground transition hover:text-foreground">
+              Contact
+            </a>
+          </div>
           <a className="home-link" href="https://manthan-darji.github.io/">
             <span className="home-ic">
               <Home className="h-7 w-7 text-neon-purple" />

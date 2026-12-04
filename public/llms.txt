@@ -1,0 +1,9 @@
+# Manthan Darji
+
+> Manthan Darji, Computer Engineering student at GEC Rajkot, betting on AI & CyberSecurity. ShadowFox intern, builder of Arc-Scan and NxVoy.
+
+## Pages
+
+- [Manthan Darji](https://www.manthan.me/): Manthan Darji, Computer Engineering student at GEC Rajkot, betting on AI & CyberSecurity. ShadowFox intern, builder of Arc-Scan and NxVoy.
+- [GTU Materials](https://manthan-darji.github.io/GTU-Materials/): Open study materials, cheat sheets, PYQ analysis and notes for GTU Computer Engineering students, Semesters 1 to 5.
+- [Manthan Darji — Permanent Home](https://manthan-darji.github.io/): Manthan Darji's permanent home on the web, with the same intro and links to GTU-Materials.

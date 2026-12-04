@@ -18,7 +18,11 @@ export function TypingText({
   as = "h1",
 }: TypingTextProps) {
   const Tag = as as any;
-  const [count, setCount] = useState(0);
+  // On the server there is no typing animation, so render the full text:
+  // crawlers and answer engines read it straight from the HTML.
+  const [count, setCount] = useState(() =>
+    typeof window === "undefined" ? text.length : 0
+  );
 
   const reduced = useMemo(() => {
     if (typeof window === "undefined") return true;
@@ -48,7 +52,9 @@ export function TypingText({
 
   return (
     <Tag className={className} aria-label={text}>
-      <span aria-hidden>{text.slice(0, count)}</span>
+      <span aria-hidden suppressHydrationWarning>
+        {text.slice(0, count)}
+      </span>
       {showCaret ? (
         <span
           aria-hidden
