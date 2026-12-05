@@ -33,7 +33,7 @@ export function HeroSection({
           }} transition={{
             duration: 0.45,
             delay: 0.18
-          }} className="mt-4 max-w-xl text-base text-muted-foreground sm:text-lg">- CSE Student | AI & CyberSecurity | Tech Enthusiast | Builder</motion.p>
+          }} className="mt-4 max-w-xl text-base text-muted-foreground sm:text-lg">- CSE Student | Tech Enthusiast | Builder</motion.p>
 
             <motion.p initial={{
             opacity: 0,
@@ -44,7 +44,7 @@ export function HeroSection({
           }} transition={{
             duration: 0.45,
             delay: 0.24
-          }} className="mt-4 max-w-xl text-base text-muted-foreground sm:text-lg">I'm a Computer Engineering student at GEC Rajkot. I work in AI and cybersecurity, and I publish GTU-Materials, open study materials for GTU students.</motion.p>
+          }} className="sr-only mt-4 max-w-xl text-base text-muted-foreground sm:text-lg">I'm a Computer Engineering student at GEC Rajkot. I work in AI and cybersecurity, and I publish GTU-Materials, open study materials for GTU students.</motion.p>
 
             <motion.div initial={{
             opacity: 0,
